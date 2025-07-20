@@ -11,6 +11,7 @@ import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Navbar from "./components/Navbar";
 import ParticleBackground from "./components/ParticleBackground";
+import CursorFollower from "./components/CursorFollower";
 
 const queryClient = new QueryClient();
 
@@ -21,8 +22,9 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
-          <ParticleBackground />
-          <Navbar />
+      <ParticleBackground />
+      <CursorFollower />
+      <Navbar />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<About />} />

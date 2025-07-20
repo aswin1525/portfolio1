@@ -129,27 +129,13 @@ const Skills = () => {
               transition={{ delay: index * 0.1, duration: 0.5 }}
               className="bg-gradient-to-br from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-white/20 transition-all duration-300"
             >
-              <div className="flex justify-between items-center mb-3">
+              <div className="mb-3">
                 <h3 className={`text-lg font-semibold ${getColor(activeCategory)}`}>
                   {skill.name}
                 </h3>
-                <span className="text-sm text-gray-400 font-mono">{skill.level}%</span>
               </div>
               
-              <p className="text-sm text-gray-400 mb-4">{skill.description}</p>
-              
-              <div className="relative">
-                <div className="h-2 bg-white/10 rounded-full overflow-hidden">
-                  <motion.div
-                    initial={{ width: 0 }}
-                    animate={{ width: `${skill.level}%` }}
-                    transition={{ delay: index * 0.1 + 0.3, duration: 1, ease: "easeOut" }}
-                    className={`h-full bg-gradient-to-r ${getGradientColor(activeCategory)} rounded-full relative`}
-                  >
-                    <div className="absolute inset-0 bg-white/20 animate-pulse rounded-full" />
-                  </motion.div>
-                </div>
-              </div>
+              <p className="text-sm text-gray-400">{skill.description}</p>
             </motion.div>
           ))}
         </motion.div>

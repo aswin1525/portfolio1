@@ -37,8 +37,8 @@ const ParticleBackground = () => {
         particles.push({
           x: Math.random() * canvas.width,
           y: Math.random() * canvas.height,
-          vx: (Math.random() - 0.5) * 0.5,
-          vy: (Math.random() - 0.5) * 0.5,
+          vx: (Math.random() - 0.5) * 0.2,
+          vy: (Math.random() - 0.5) * 0.2,
           size: Math.random() * 2 + 1,
           opacity: Math.random() * 0.6 + 0.2,
           color: Math.random() > 0.5 ? "#00FF7F" : "#00CED1",

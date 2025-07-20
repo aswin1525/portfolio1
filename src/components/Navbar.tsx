@@ -77,7 +77,7 @@ const Navbar = () => {
                     {isActive(item.path) && (
                       <motion.div
                         layoutId="activeTab"
-                        className="absolute inset-0 bg-white/5 backdrop-blur-sm border border-neon-green/30 rounded-lg"
+                        className="absolute inset-0 bg-white/5 border border-neon-green/30 rounded-lg"
                         transition={{ type: "spring", duration: 0.6 }}
                       />
                     )}
