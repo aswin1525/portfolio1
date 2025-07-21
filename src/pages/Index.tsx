@@ -124,7 +124,7 @@ const Index = () => {
                 transition={{ delay: index * 0.2, duration: 0.6 }}
                 viewport={{ once: true }}
                 whileHover={{ scale: 1.05 }}
-                className="text-center p-8 bg-gradient-to-br from-card/60 to-card/40 backdrop-blur-sm border border-white/10 rounded-2xl hover:border-white/20 transition-all duration-300"
+                className="text-center p-8 bg-gradient-to-br from-card/60 to-card/40 backdrop-blur-sm border border-white/10 rounded-2xl hover:border-neon-green/30 hover:shadow-[0_0_30px_hsl(var(--neon-green)/0.3)] transition-all duration-300"
               >
                 <div className={`inline-flex p-4 rounded-2xl bg-gradient-to-r ${
                   stat.color === "neon-green" 
@@ -133,7 +133,11 @@ const Index = () => {
                 } mb-4`}>
                   <stat.icon className="h-8 w-8 text-black" />
                 </div>
-                <div className={`text-4xl font-bold text-${stat.color} mb-2 animate-glow-pulse`}>
+                <div className={`text-4xl font-bold mb-2 ${
+                  stat.color === "neon-green" 
+                    ? "text-neon-green drop-shadow-[0_0_10px_hsl(var(--neon-green))]" 
+                    : "text-ocean-blue drop-shadow-[0_0_10px_hsl(var(--ocean-blue))]"
+                }`}>
                   {stat.number}
                 </div>
                 <div className="text-gray-400 font-medium">{stat.label}</div>
@@ -191,7 +195,7 @@ const Index = () => {
                 whileHover={{ scale: 1.05, rotateY: 5 }}
                 className="group cursor-pointer"
               >
-                <div className="relative bg-gradient-to-br from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-white/20 transition-all duration-300">
+                <div className="relative bg-gradient-to-br from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-neon-green/40 hover:shadow-[0_0_25px_hsl(var(--neon-green)/0.2)] transition-all duration-300">
                   <div className={`absolute inset-0 bg-gradient-to-r ${project.gradient} rounded-2xl blur-xl opacity-0 group-hover:opacity-20 transition-opacity duration-300`} />
                   <div className="relative z-10">
                     <div className={`w-full h-32 bg-gradient-to-r ${project.gradient} rounded-xl mb-4 opacity-20`} />
