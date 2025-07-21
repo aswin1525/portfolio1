@@ -36,29 +36,37 @@ const Index = () => {
           <motion.h1
             variants={itemVariants}
             className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight"
-          >
-            <span className="text-foreground animate-glow-pulse" style={{ 
+            style={{ 
               background: 'linear-gradient(135deg, hsl(var(--neon-green)), hsl(var(--ocean-blue)))',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text'
-            }}>
-              Aswin M
-            </span>
+              backgroundClip: 'text',
+              filter: 'drop-shadow(0 0 20px hsl(var(--neon-green) / 0.5))'
+            }}
+          >
+            Aswin M
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
-            className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-8 text-foreground"
+            className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-8"
+            style={{ 
+              color: 'hsl(var(--neon-green))',
+              textShadow: '0 0 20px hsl(var(--neon-green) / 0.5)'
+            }}
           >
             Full-Stack Developer
-            <span className="mx-2" style={{ color: 'hsl(var(--neon-green))' }}>|</span>
-            Creative Designer
+            <span className="mx-2" style={{ color: 'hsl(var(--ocean-blue))' }}>|</span>
+            <span style={{ color: 'hsl(var(--ocean-blue))', textShadow: '0 0 20px hsl(var(--ocean-blue) / 0.5)' }}>Creative Designer</span>
           </motion.h2>
 
           <motion.p
             variants={itemVariants}
-            className="text-lg md:text-xl text-foreground/80 mb-12 max-w-3xl mx-auto leading-relaxed"
+            className="text-lg md:text-xl mb-12 max-w-3xl mx-auto leading-relaxed"
+            style={{ 
+              color: 'hsl(var(--ocean-blue))',
+              textShadow: '0 0 10px hsl(var(--ocean-blue) / 0.2)'
+            }}
           >
             I craft premium full-stack solutions with an eye for creative design. 
             From building scalable portals to designing posters that pop, 
@@ -143,7 +151,10 @@ const Index = () => {
                 }}>
                   {stat.number}
                 </div>
-                <div className="text-foreground/60 font-medium">{stat.label}</div>
+                <div className="font-medium" style={{
+                  color: `hsl(var(--${stat.color}))`,
+                  textShadow: `0 0 8px hsl(var(--${stat.color}) / 0.3)`
+                }}>{stat.label}</div>
               </motion.div>
             ))}
           </motion.div>
@@ -160,10 +171,19 @@ const Index = () => {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent">
+            <h2 className="text-3xl md:text-5xl font-bold mb-6" style={{ 
+              background: 'linear-gradient(135deg, hsl(var(--neon-green)), hsl(var(--ocean-blue)))',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              backgroundClip: 'text',
+              filter: 'drop-shadow(0 0 15px hsl(var(--neon-green) / 0.3))'
+            }}>
               Featured Projects
             </h2>
-            <p className="text-xl text-foreground/80 max-w-3xl mx-auto">
+            <p className="text-xl max-w-3xl mx-auto" style={{ 
+              color: 'hsl(var(--neon-green))',
+              textShadow: '0 0 10px hsl(var(--neon-green) / 0.3)'
+            }}>
               A glimpse into my latest work combining technology and creativity
             </p>
           </motion.div>
@@ -202,9 +222,18 @@ const Index = () => {
                   <div className={`absolute inset-0 bg-gradient-to-r ${project.gradient} rounded-2xl blur-xl opacity-0 group-hover:opacity-20 transition-opacity duration-300`} />
                   <div className="relative z-10">
                     <div className={`w-full h-32 bg-gradient-to-r ${project.gradient} rounded-xl mb-4 opacity-20`} />
-                    <h3 className="text-xl font-bold text-foreground mb-2">{project.title}</h3>
-                    <p className="text-foreground/60 mb-4">{project.description}</p>
-                    <div className="text-sm font-mono" style={{ color: 'hsl(var(--neon-green))' }}>{project.tech}</div>
+                    <h3 className="text-xl font-bold mb-2" style={{ 
+                      color: 'hsl(var(--neon-green))',
+                      textShadow: '0 0 10px hsl(var(--neon-green) / 0.3)'
+                    }}>{project.title}</h3>
+                    <p className="mb-4" style={{ 
+                      color: 'hsl(var(--ocean-blue))',
+                      textShadow: '0 0 8px hsl(var(--ocean-blue) / 0.2)'
+                    }}>{project.description}</p>
+                    <div className="text-sm font-mono" style={{ 
+                      color: 'hsl(var(--neon-green))',
+                      textShadow: '0 0 5px hsl(var(--neon-green) / 0.4)'
+                    }}>{project.tech}</div>
                   </div>
                 </div>
               </motion.div>
@@ -244,10 +273,19 @@ const Index = () => {
           >
             <div className="absolute inset-0 bg-gradient-to-r from-neon-green/5 to-ocean-blue/5 rounded-3xl" />
             <div className="relative z-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ 
+                background: 'linear-gradient(135deg, hsl(var(--neon-green)), hsl(var(--ocean-blue)))',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+                filter: 'drop-shadow(0 0 15px hsl(var(--neon-green) / 0.3))'
+              }}>
                 Ready to bring your ideas to life?
               </h2>
-              <p className="text-xl text-foreground/80 mb-8 max-w-2xl mx-auto">
+              <p className="text-xl mb-8 max-w-2xl mx-auto" style={{ 
+                color: 'hsl(var(--neon-green))',
+                textShadow: '0 0 10px hsl(var(--neon-green) / 0.2)'
+              }}>
                 Let's collaborate to create something extraordinary together. 
                 From concept to deployment, I'll help you build the future.
               </p>
