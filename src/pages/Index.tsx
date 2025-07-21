@@ -27,7 +27,7 @@ const Index = () => {
             variants={itemVariants}
             className="mb-8"
           >
-            <div className="inline-flex items-center px-4 py-2 bg-white/5 backdrop-blur-sm border border-white/20 rounded-full text-sm text-gray-300 mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-white/5 backdrop-blur-sm border border-white/20 rounded-full text-sm text-foreground/60 mb-6">
               <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse mr-2" />
               Available for new projects
             </div>
@@ -37,23 +37,28 @@ const Index = () => {
             variants={itemVariants}
             className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight"
           >
-            <span className="bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent animate-glow-pulse">
+            <span className="text-foreground animate-glow-pulse" style={{ 
+              background: 'linear-gradient(135deg, hsl(var(--neon-green)), hsl(var(--ocean-blue)))',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              backgroundClip: 'text'
+            }}>
               Aswin M
             </span>
           </motion.h1>
 
           <motion.h2
             variants={itemVariants}
-            className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-8 text-gray-200"
+            className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-8 text-foreground"
           >
             Full-Stack Developer
-            <span className="text-neon-green mx-2">|</span>
+            <span className="mx-2" style={{ color: 'hsl(var(--neon-green))' }}>|</span>
             Creative Designer
           </motion.h2>
 
           <motion.p
             variants={itemVariants}
-            className="text-lg md:text-xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed"
+            className="text-lg md:text-xl text-foreground/80 mb-12 max-w-3xl mx-auto leading-relaxed"
           >
             I craft premium full-stack solutions with an eye for creative design. 
             From building scalable portals to designing posters that pop, 
@@ -77,7 +82,7 @@ const Index = () => {
               <Button
                 variant="outline"
                 size="lg"
-                className="border-white/30 text-white hover:bg-white/10 hover:border-neon-green/50 transition-all duration-300 text-lg px-8 py-6"
+                className="border-white/30 text-foreground hover:bg-white/10 hover:border-neon-green/50 transition-all duration-300 text-lg px-8 py-6"
               >
                 Get In Touch
               </Button>
@@ -133,10 +138,12 @@ const Index = () => {
                 } mb-4`}>
                   <stat.icon className="h-8 w-8 text-black" />
                 </div>
-                <div className={`text-4xl font-bold text-${stat.color} mb-2 animate-glow-pulse`}>
+                <div className="text-4xl font-bold mb-2 animate-glow-pulse" style={{
+                  color: `hsl(var(--${stat.color}))`
+                }}>
                   {stat.number}
                 </div>
-                <div className="text-gray-400 font-medium">{stat.label}</div>
+                <div className="text-foreground/60 font-medium">{stat.label}</div>
               </motion.div>
             ))}
           </motion.div>
@@ -156,7 +163,7 @@ const Index = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent">
               Featured Projects
             </h2>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl text-foreground/80 max-w-3xl mx-auto">
               A glimpse into my latest work combining technology and creativity
             </p>
           </motion.div>
@@ -195,9 +202,9 @@ const Index = () => {
                   <div className={`absolute inset-0 bg-gradient-to-r ${project.gradient} rounded-2xl blur-xl opacity-0 group-hover:opacity-20 transition-opacity duration-300`} />
                   <div className="relative z-10">
                     <div className={`w-full h-32 bg-gradient-to-r ${project.gradient} rounded-xl mb-4 opacity-20`} />
-                    <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
-                    <p className="text-gray-400 mb-4">{project.description}</p>
-                    <div className="text-sm text-neon-green font-mono">{project.tech}</div>
+                    <h3 className="text-xl font-bold text-foreground mb-2">{project.title}</h3>
+                    <p className="text-foreground/60 mb-4">{project.description}</p>
+                    <div className="text-sm font-mono" style={{ color: 'hsl(var(--neon-green))' }}>{project.tech}</div>
                   </div>
                 </div>
               </motion.div>
@@ -215,7 +222,7 @@ const Index = () => {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white/30 text-white hover:bg-white/10 hover:border-neon-green/50 transition-all duration-300"
+                className="border-white/30 text-foreground hover:bg-white/10 hover:border-neon-green/50 transition-all duration-300"
               >
                 View All Projects
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -237,10 +244,10 @@ const Index = () => {
           >
             <div className="absolute inset-0 bg-gradient-to-r from-neon-green/5 to-ocean-blue/5 rounded-3xl" />
             <div className="relative z-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
                 Ready to bring your ideas to life?
               </h2>
-              <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+              <p className="text-xl text-foreground/80 mb-8 max-w-2xl mx-auto">
                 Let's collaborate to create something extraordinary together. 
                 From concept to deployment, I'll help you build the future.
               </p>
@@ -257,7 +264,7 @@ const Index = () => {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10 transition-all duration-300 px-8 py-6"
+                  className="border-white/30 text-foreground hover:bg-white/10 transition-all duration-300 px-8 py-6"
                 >
                   <Download className="mr-2 h-5 w-5" />
                   Download Resume
