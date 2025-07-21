@@ -33,6 +33,13 @@ const Index = () => {
             </div>
           </motion.div>
 
+          {/* Test color display */}
+          <div className="flex gap-4 justify-center mb-4">
+            <div className="w-10 h-10 bg-neon-green rounded"></div>
+            <div className="w-10 h-10 bg-ocean-blue rounded"></div>
+            <div className="w-20 h-10 bg-gradient-to-r from-neon-green to-ocean-blue rounded"></div>
+          </div>
+
           <motion.h1
             variants={itemVariants}
             className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight"
