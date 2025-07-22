@@ -81,7 +81,7 @@ const Contact = () => {
         >
           <motion.h1
             variants={itemVariants}
-            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent"
+            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-neon bg-clip-text text-transparent"
           >
             Get In Touch
           </motion.h1>
@@ -169,7 +169,7 @@ const Contact = () => {
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-gradient-to-r from-neon-green to-ocean-blue text-black hover:opacity-90 transition-all duration-300 font-semibold py-6"
+                    className="w-full bg-gradient-neon text-black hover:opacity-90 transition-all duration-300 font-semibold py-6"
                   >
                     {isSubmitting ? (
                       <motion.div
@@ -210,10 +210,10 @@ const Contact = () => {
                     whileHover={{ scale: 1.02 }}
                     className="flex items-center space-x-4 p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group"
                   >
-                    <div className={`p-3 rounded-lg bg-gradient-to-r ${
+                    <div className={`p-3 rounded-lg ${
                       info.color === "neon-green" 
-                        ? "from-neon-green to-neon-green/60" 
-                        : "from-ocean-blue to-ocean-blue/60"
+                        ? "bg-gradient-neon" 
+                        : "bg-gradient-neon-reverse"
                     }`}>
                       <info.icon className="h-6 w-6 text-black" />
                     </div>
