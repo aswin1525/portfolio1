@@ -37,7 +37,7 @@ const Index = () => {
             variants={itemVariants}
             className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight"
           >
-            <span className="bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent animate-glow-pulse">
+            <span className="bg-gradient-neon bg-clip-text text-transparent animate-glow-pulse">
               Aswin M
             </span>
           </motion.h1>
@@ -67,7 +67,7 @@ const Index = () => {
             <Link to="/projects">
               <Button
                 size="lg"
-                className="bg-gradient-to-r from-neon-green to-ocean-blue text-black hover:opacity-90 transition-all duration-300 text-lg px-8 py-6 group"
+                className="bg-gradient-neon text-black hover:opacity-90 transition-all duration-300 text-lg px-8 py-6 group"
               >
                 View My Work
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" />
@@ -153,7 +153,7 @@ const Index = () => {
             viewport={{ once: true }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent">
+            <h2 className="text-3xl md:text-5xl font-bold mb-6 bg-gradient-neon bg-clip-text text-transparent">
               Featured Projects
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
@@ -248,7 +248,7 @@ const Index = () => {
                 <Link to="/contact">
                   <Button
                     size="lg"
-                    className="bg-gradient-to-r from-neon-green to-ocean-blue text-black hover:opacity-90 transition-all duration-300 px-8 py-6"
+                    className="bg-gradient-neon text-black hover:opacity-90 transition-all duration-300 px-8 py-6"
                   >
                     Start a Project
                     <ArrowRight className="ml-2 h-5 w-5" />

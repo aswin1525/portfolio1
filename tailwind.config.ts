@@ -117,7 +117,9 @@ export default {
 			backgroundImage: {
 				'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
 				'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-				'cyber-grid': 'linear-gradient(rgba(0, 255, 127, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 255, 127, 0.1) 1px, transparent 1px)'
+				'cyber-grid': 'linear-gradient(rgba(0, 255, 127, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 255, 127, 0.1) 1px, transparent 1px)',
+				'gradient-neon': 'linear-gradient(135deg, hsl(var(--neon-green)), hsl(var(--ocean-blue)))',
+				'gradient-neon-reverse': 'linear-gradient(135deg, hsl(var(--ocean-blue)), hsl(var(--neon-green)))'
 			}
 		}
 	},
