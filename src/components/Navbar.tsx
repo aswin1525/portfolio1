@@ -46,10 +46,10 @@ const Navbar = () => {
             className="flex items-center space-x-2"
           >
             <Link to="/" className="flex items-center space-x-2 group">
-              <div className="p-2 rounded-lg bg-gradient-to-r from-neon-green to-ocean-blue">
+              <div className="p-2 rounded-lg bg-gradient-neon">
                 <Code2 className="h-6 w-6 text-black" />
               </div>
-              <span className="text-xl font-bold bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent">
+              <span className="text-xl font-bold bg-gradient-neon bg-clip-text text-transparent">
                 Aswin M
               </span>
             </Link>
@@ -81,7 +81,7 @@ const Navbar = () => {
                         transition={{ type: "spring", duration: 0.6 }}
                       />
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-r from-neon-green/20 to-ocean-blue/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    <div className="absolute inset-0 bg-gradient-neon opacity-20 rounded-lg group-hover:opacity-100 transition-opacity duration-300" />
                   </Link>
                 </motion.div>
               ))}

@@ -11,7 +11,7 @@ const Projects = () => {
       description: "A comprehensive portal for managing student attendance and academic records with real-time updates and analytics.",
       tech: ["React", "Supabase", "TailwindCSS", "TypeScript"],
       icon: Database,
-      gradient: "from-neon-green to-ocean-blue",
+      gradient: "neon",
       features: ["Real-time sync", "Analytics dashboard", "Role-based access", "Responsive design"],
     },
     {
@@ -19,7 +19,7 @@ const Projects = () => {
       description: "Interactive dashboard for IPL auction analysis with dynamic visualizations and player statistics.",
       tech: ["Power BI", "React", "D3.js", "Python"],
       icon: BarChart3,
-      gradient: "from-ocean-blue to-neon-green",
+      gradient: "neon-reverse",
       features: ["Live data visualization", "Player analytics", "Auction insights", "Performance metrics"],
     },
     {
@@ -27,7 +27,7 @@ const Projects = () => {
       description: "A stunning digital gallery showcasing Red Dead Redemption 2 fan artwork with immersive design.",
       tech: ["React", "Framer Motion", "CSS3", "Digital Art"],
       icon: Palette,
-      gradient: "from-neon-green/80 to-ocean-blue/80",
+      gradient: "neon",
       features: ["3D gallery effects", "Artwork showcase", "Interactive design", "Mobile optimized"],
     },
   ];
@@ -43,7 +43,7 @@ const Projects = () => {
         >
           <motion.h1
             variants={itemVariants}
-            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent"
+            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-neon bg-clip-text text-transparent"
           >
             Featured Projects
           </motion.h1>
@@ -74,7 +74,7 @@ const Projects = () => {
               <div className={`space-y-6 ${index % 2 === 1 ? "lg:col-start-2" : ""}`}>
                 <div className="space-y-4">
                   <div className="flex items-center space-x-3">
-                    <div className={`p-3 rounded-lg bg-gradient-to-r ${project.gradient}`}>
+                    <div className={`p-3 rounded-lg bg-gradient-${project.gradient}`}>
                       <project.icon className="h-6 w-6 text-black" />
                     </div>
                     <h2 className="text-2xl font-bold text-white">{project.title}</h2>
@@ -113,7 +113,7 @@ const Projects = () => {
                 <div className="flex space-x-4">
                   <Button
                     variant="default"
-                    className="bg-gradient-to-r from-neon-green to-ocean-blue text-black hover:opacity-90 transition-opacity duration-300"
+                    className="bg-gradient-neon text-black hover:opacity-90 transition-opacity duration-300"
                   >
                     <ExternalLink className="h-4 w-4 mr-2" />
                     View Project
@@ -134,7 +134,7 @@ const Projects = () => {
                   whileHover={{ rotateY: 5, rotateX: 5 }}
                   className="relative group perspective-1000"
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${project.gradient} rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-300`} />
+                  <div className={`absolute inset-0 bg-gradient-${project.gradient} rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-300`} />
                   <div className="relative bg-gradient-to-br from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-2xl p-8 aspect-video flex items-center justify-center">
                     <div className="text-center space-y-4">
                       <project.icon className="h-16 w-16 mx-auto text-white/60" />
@@ -143,7 +143,7 @@ const Projects = () => {
                         <div className="h-2 bg-white/10 rounded-full w-3/4 mx-auto" />
                         <div className="h-2 bg-white/10 rounded-full w-1/2 mx-auto" />
                       </div>
-                      <div className={`text-xs text-white/60 bg-gradient-to-r ${project.gradient} bg-clip-text text-transparent font-mono`}>
+                      <div className={`text-xs text-white/60 bg-gradient-${project.gradient} bg-clip-text text-transparent font-mono`}>
                         PROJECT PREVIEW
                       </div>
                     </div>
@@ -167,7 +167,7 @@ const Projects = () => {
           </p>
           <Button
             size="lg"
-            className="bg-gradient-to-r from-neon-green to-ocean-blue text-black hover:opacity-90 transition-opacity duration-300"
+            className="bg-gradient-neon text-black hover:opacity-90 transition-opacity duration-300"
           >
             Get In Touch
           </Button>

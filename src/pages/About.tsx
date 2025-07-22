@@ -38,7 +38,7 @@ const About = () => {
         >
           <motion.h1
             variants={itemVariants}
-            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-neon-green to-ocean-blue bg-clip-text text-transparent"
+            className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-neon bg-clip-text text-transparent"
           >
             About Me
           </motion.h1>
@@ -118,7 +118,7 @@ const About = () => {
               whileHover={{ scale: 1.05 }}
               className="bg-gradient-to-br from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-xl p-6 group hover:border-neon-green/30 transition-all duration-300"
             >
-              <div className="bg-gradient-to-r from-neon-green to-ocean-blue p-3 rounded-lg w-fit mb-4 group-hover:scale-110 transition-transform duration-300">
+              <div className="bg-gradient-neon p-3 rounded-lg w-fit mb-4 group-hover:scale-110 transition-transform duration-300">
                 <service.icon className="h-6 w-6 text-black" />
               </div>
               <h3 className="text-lg font-semibold text-white mb-2">{service.title}</h3>
