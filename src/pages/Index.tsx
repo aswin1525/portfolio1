@@ -29,7 +29,7 @@ const Index = () => {
           >
             <div className="inline-flex items-center px-4 py-2 bg-white/5 backdrop-blur-sm border border-white/20 rounded-full text-sm text-gray-300 mb-6">
               <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse mr-2" />
-              Available for new projects
+              Keep learning, keep growing!
             </div>
           </motion.div>
 
@@ -46,7 +46,7 @@ const Index = () => {
             variants={itemVariants}
             className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-8 text-gray-200"
           >
-            Full-Stack Developer
+            Developer
             <span className="text-neon-green mx-2">|</span>
             Creative Designer
           </motion.h2>
@@ -55,9 +55,8 @@ const Index = () => {
             variants={itemVariants}
             className="text-lg md:text-xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed"
           >
-            I craft premium full-stack solutions with an eye for creative design. 
-            From building scalable portals to designing posters that pop, 
-            I merge code and creativity seamlessly.
+            I am a passionate developer with strong problem-solving and analytical abilities.
+            I continuously learn modern technologies to build effective solutions.
           </motion.p>
 
           <motion.div
@@ -114,7 +113,7 @@ const Index = () => {
           >
             {[
               { number: "15+", label: "Projects Completed", icon: Code2, color: "neon-green" },
-              { number: "3+", label: "Years Experience", icon: Zap, color: "ocean-blue" },
+              { number: "50+", label: "New Technologies", icon: Zap, color: "ocean-blue" },
               { number: "100%", label: "Passion Driven", icon: Palette, color: "neon-green" },
             ].map((stat, index) => (
               <motion.div
@@ -164,21 +163,21 @@ const Index = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: "College Portal",
-                description: "Attendance & marks management system",
+                title: "Attendance Portal",
+                description: "Student–staff portal with analytics",
                 tech: "React • Supabase",
                 gradient: "from-neon-green to-ocean-blue",
               },
               {
-                title: "IPL Dashboard",
-                description: "Interactive auction analytics",
-                tech: "Power BI • React",
+                title: "AI Image Gen",
+                description: "Creative automation system",
+                tech: "Stable Diffusion • Python",
                 gradient: "from-ocean-blue to-neon-green",
               },
               {
-                title: "RDR2 Gallery",
-                description: "Digital fan art showcase",
-                tech: "React • Framer Motion",
+                title: "Sentiment Analyzer",
+                description: "Product review analysis",
+                tech: "Python • VADER",
                 gradient: "from-neon-green/80 to-ocean-blue/80",
               },
             ].map((project, index) => (

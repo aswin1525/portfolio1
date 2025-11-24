@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { Send, Mail, Phone, MapPin, Github, Linkedin, Twitter } from "lucide-react";
+import { Send, Mail, Phone, MapPin, Github, Linkedin, Twitter, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -44,15 +44,15 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "aswin.dev@example.com",
-      href: "mailto:aswin.dev@example.com",
+      value: "aswin1525aswin@gmail.com",
+      href: "mailto:aswin1525aswin@gmail.com",
       color: "neon-green",
     },
     {
-      icon: Phone,
-      label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      icon: Instagram,
+      label: "Instagram",
+      value: "_aswin_1525",
+      href: "_asinw_1525",
       color: "ocean-blue",
     },
     {
@@ -89,7 +89,7 @@ const Contact = () => {
             variants={itemVariants}
             className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
           >
-            Ready to bring your ideas to life? Let's collaborate on something amazing!
+            share your ideas and feedback
           </motion.p>
         </motion.div>
 
@@ -254,11 +254,10 @@ const Contact = () => {
               <h2 className="text-2xl font-bold text-white mb-4">Availability</h2>
               <div className="flex items-center space-x-3 mb-4">
                 <div className="w-3 h-3 bg-neon-green rounded-full animate-pulse" />
-                <span className="text-neon-green font-medium">Available for new projects</span>
+                <span className="text-neon-green font-medium">Available</span>
               </div>
               <p className="text-gray-300 leading-relaxed">
-                I'm currently accepting new projects and collaborations. 
-                Let's discuss how we can work together to create something amazing!
+                Let's discuss and create something amazing!
               </p>
             </div>
           </motion.div>

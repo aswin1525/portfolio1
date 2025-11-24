@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { Code2, Database, Palette, BarChart3, Server, Smartphone } from "lucide-react";
+import { Code2, Database, Palette, Brain, Server, Wrench } from "lucide-react";
 import { containerVariants, itemVariants } from "@/utils/animations";
 
 const Skills = () => {
@@ -11,57 +11,51 @@ const Skills = () => {
     { id: "backend", name: "Backend", icon: Server, color: "ocean-blue" },
     { id: "database", name: "Database", icon: Database, color: "neon-green" },
     { id: "design", name: "Design", icon: Palette, color: "ocean-blue" },
-    { id: "analytics", name: "Analytics", icon: BarChart3, color: "neon-green" },
-    { id: "mobile", name: "Mobile", icon: Smartphone, color: "ocean-blue" },
+    { id: "ai_data", name: "AI & Data", icon: Brain, color: "neon-green" },
+    { id: "tools", name: "Tools", icon: Wrench, color: "ocean-blue" },
   ];
 
   const skills = {
     frontend: [
-      { name: "ReactJS", level: 95, description: "Advanced component architecture & hooks" },
-      { name: "TailwindCSS", level: 90, description: "Responsive design & utility-first CSS" },
-      { name: "TypeScript", level: 85, description: "Type-safe development & complex applications" },
-      { name: "JavaScript", level: 92, description: "ES6+ features & modern patterns" },
+      { name: "React", level: 90, description: "Component-based UI development" },
+      { name: "Tailwind CSS", level: 95, description: "Utility-first styling" },
+      { name: "HTML/CSS", level: 95, description: "Semantic markup & styling" },
+      { name: "JavaScript", level: 88, description: "ES6+ features & DOM manipulation" },
     ],
     backend: [
-      { name: "Node.js", level: 88, description: "Server-side development & APIs" },
-      { name: "Express.js", level: 85, description: "RESTful APIs & middleware" },
-      { name: "Python", level: 80, description: "Data processing & automation scripts" },
-      { name: "Java", level: 75, description: "Object-oriented programming & enterprise apps" },
+      { name: "Java", level: 85, description: "Core & Advanced Java programming" },
+      { name: "Spring Boot", level: 80, description: "Enterprise application development" },
+      { name: "Python", level: 85, description: "Scripting & backend logic" },
+      { name: "REST APIs", level: 88, description: "API design & integration" },
+      { name: "C/C++", level: 75, description: "System programming basics" },
     ],
     database: [
-      { name: "Supabase", level: 90, description: "Real-time databases & authentication" },
-      { name: "MongoDB", level: 85, description: "NoSQL databases & aggregation pipelines" },
-      { name: "PostgreSQL", level: 78, description: "Relational databases & complex queries" },
-      { name: "Firebase", level: 82, description: "Cloud databases & real-time sync" },
+      { name: "Supabase", level: 90, description: "Open source Firebase alternative" },
+      { name: "MySQL", level: 85, description: "Relational database management" },
+      { name: "PostgreSQL", level: 82, description: "Advanced object-relational database" },
     ],
     design: [
-      { name: "UI/UX Design", level: 88, description: "User-centered design principles" },
-      { name: "Digital Art", level: 85, description: "Digital illustrations & poster design" },
-      { name: "Figma", level: 80, description: "Prototyping & design systems" },
-      { name: "Adobe Creative Suite", level: 75, description: "Photoshop, Illustrator & design tools" },
+      { name: "Figma", level: 85, description: "UI/UX design & prototyping" },
+      { name: "Canva", level: 90, description: "Graphic design & visual content" },
+      { name: "Graphic Design", level: 80, description: "Visual communication principles" },
     ],
-    analytics: [
-      { name: "Power BI", level: 90, description: "Advanced dashboards & data visualization" },
-      { name: "Data Analysis", level: 85, description: "Statistical analysis & insights" },
-      { name: "Excel", level: 88, description: "Complex formulas & data modeling" },
-      { name: "Google Analytics", level: 75, description: "Web analytics & user behavior" },
+    ai_data: [
+      { name: "Stable Diffusion", level: 85, description: "AI image generation models" },
+      { name: "Prompt Engineering", level: 90, description: "Optimizing AI model outputs" },
+      { name: "Midjourney", level: 88, description: "Generative art creation" },
+      { name: "ML Basics", level: 75, description: "Foundational machine learning concepts" },
     ],
-    mobile: [
-      { name: "React Native", level: 78, description: "Cross-platform mobile development" },
-      { name: "Progressive Web Apps", level: 85, description: "PWA development & optimization" },
-      { name: "Responsive Design", level: 92, description: "Mobile-first design approach" },
-      { name: "App Optimization", level: 80, description: "Performance & user experience" },
+    tools: [
+      { name: "VS Code", level: 95, description: "Primary code editor" },
+      { name: "IntelliJ IDEA", level: 90, description: "Java development IDE" },
+      { name: "Git & GitHub", level: 88, description: "Version control & collaboration" },
+      { name: "Postman", level: 85, description: "API testing & documentation" },
     ],
   };
 
   const getColor = (category: string) => {
     const cat = categories.find(c => c.id === category);
     return cat?.color === "neon-green" ? "text-neon-green" : "text-ocean-blue";
-  };
-
-  const getGradientColor = (category: string) => {
-    const cat = categories.find(c => c.id === category);
-    return cat?.color === "neon-green" ? "from-neon-green to-neon-green/60" : "from-ocean-blue to-ocean-blue/60";
   };
 
   return (
@@ -101,11 +95,10 @@ const Skills = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => setActiveCategory(category.id)}
-              className={`flex items-center space-x-2 px-6 py-3 rounded-xl border transition-all duration-300 ${
-                activeCategory === category.id
+              className={`flex items-center space-x-2 px-6 py-3 rounded-xl border transition-all duration-300 ${activeCategory === category.id
                   ? `bg-gradient-to-r from-${category.color} to-${category.color}/60 text-black border-transparent`
                   : "bg-white/5 backdrop-blur-sm border-white/20 text-gray-300 hover:border-white/40"
-              }`}
+                }`}
             >
               <category.icon className="h-5 w-5" />
               <span className="font-medium">{category.name}</span>
@@ -134,7 +127,7 @@ const Skills = () => {
                   {skill.name}
                 </h3>
               </div>
-              
+
               <p className="text-sm text-gray-400">{skill.description}</p>
             </motion.div>
           ))}
@@ -149,8 +142,8 @@ const Skills = () => {
         >
           {[
             { number: "20+", label: "Technologies", color: "neon-green" },
-            { number: "15+", label: "Projects", color: "ocean-blue" },
-            { number: "3+", label: "Years Experience", color: "neon-green" },
+            { number: "4+", label: "Projects", color: "ocean-blue" },
+            { number: "100%", label: "Creative", color: "neon-green" },
             { number: "100%", label: "Passion", color: "ocean-blue" },
           ].map((stat, index) => (
             <motion.div
@@ -185,7 +178,7 @@ const Skills = () => {
           <div className="p-6 font-mono text-sm">
             <div className="text-neon-green">const developer = {`{`}</div>
             <div className="ml-4 text-gray-300">name: <span className="text-ocean-blue">"Aswin M"</span>,</div>
-            <div className="ml-4 text-gray-300">role: <span className="text-ocean-blue">"Full-Stack Developer | Creative Designer"</span>,</div>
+            <div className="ml-4 text-gray-300">role: <span className="text-ocean-blue">"Developer | Creative Designer"</span>,</div>
             <div className="ml-4 text-gray-300">passionate_about: [</div>
             <div className="ml-8 text-ocean-blue">"Building scalable solutions",</div>
             <div className="ml-8 text-ocean-blue">"Creative problem solving",</div>

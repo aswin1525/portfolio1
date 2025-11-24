@@ -60,14 +60,14 @@ const About = () => {
             <div className="bg-gradient-to-r from-card/80 to-card/60 backdrop-blur-sm border border-white/10 rounded-2xl p-8">
               <h2 className="text-2xl font-bold text-neon-green mb-4">My Story</h2>
               <p className="text-gray-300 leading-relaxed mb-4">
-                I craft premium full-stack solutions with an eye for creative design. 
-                From building scalable portals to designing posters that pop, I merge 
-                code and creativity seamlessly.
+                To contribute effectively to an organization by applying strong problem-solving,
+                programming, and analytical abilities, while continuously learning modern
+                technologies and staying updated with current industry trends.
               </p>
               <p className="text-gray-300 leading-relaxed">
-                My journey began with a fascination for how technology can solve real-world 
-                problems while looking absolutely stunning. Every project is an opportunity 
-                to push boundaries and create something extraordinary.
+                I am a quick learner who thrives in teamwork environments and possesses excellent
+                communication skills. My passion lies in solving complex problems creatively
+                and efficiently.
               </p>
             </div>
           </motion.div>
@@ -85,19 +85,19 @@ const About = () => {
                 <ul className="space-y-3 text-gray-300">
                   <li className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse" />
-                    <span>Full-Stack Developer & Creative Designer</span>
+                    <span>Creative problem-solving</span>
                   </li>
                   <li className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-ocean-blue rounded-full animate-pulse" />
-                    <span>Passionate about scalable solutions</span>
+                    <span>Strong analytical thinking</span>
                   </li>
                   <li className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse" />
-                    <span>Expert in modern web technologies</span>
+                    <span>Follows modern tech trends</span>
                   </li>
                   <li className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-ocean-blue rounded-full animate-pulse" />
-                    <span>Creative problem solver</span>
+                    <span>Teamwork & communication skills</span>
                   </li>
                 </ul>
               </div>

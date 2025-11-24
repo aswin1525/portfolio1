@@ -7,28 +7,56 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "College Attendance & Marks Portal",
-      description: "A comprehensive portal for managing student attendance and academic records with real-time updates and analytics.",
-      tech: ["React", "Supabase", "TailwindCSS", "TypeScript"],
+      title: "Attendance & CAT Marks Portal",
+      description: "Student–staff portal with login, attendance dashboard, CAT marks analytics, and staff data-entry system.",
+      tech: ["React", "Supabase", "Tailwind CSS"],
       icon: Database,
       gradient: "neon",
-      features: ["Real-time sync", "Analytics dashboard", "Role-based access", "Responsive design"],
+      features: [
+        "Student/Staff Login",
+        "Attendance Dashboard",
+        "Marks Analytics",
+        "Data Entry System"
+      ],
     },
     {
-      title: "IPL Auction Dashboard",
-      description: "Interactive dashboard for IPL auction analysis with dynamic visualizations and player statistics.",
-      tech: ["Power BI", "React", "D3.js", "Python"],
-      icon: BarChart3,
-      gradient: "neon-reverse",
-      features: ["Live data visualization", "Player analytics", "Auction insights", "Performance metrics"],
-    },
-    {
-      title: "RDR2 Fan Art Gallery",
-      description: "A stunning digital gallery showcasing Red Dead Redemption 2 fan artwork with immersive design.",
-      tech: ["React", "Framer Motion", "CSS3", "Digital Art"],
+      title: "AI Image Generation System",
+      description: "Implemented AI-driven image generation workflows using Stable Diffusion and prompt engineering for creative outputs.",
+      tech: ["Stable Diffusion", "Python", "Prompt Engineering"],
       icon: Palette,
+      gradient: "neon-reverse",
+      features: [
+        "Text-to-Image Generation",
+        "Creative Automation",
+        "Prompt Engineering",
+        "High Quality Outputs"
+      ],
+    },
+    {
+      title: "Sentiment Analyzer",
+      description: "Python-based sentiment analysis using VADER, word clouds, charts, and CSV dataset handling.",
+      tech: ["Python", "VADER", "Data Visualization"],
+      icon: BarChart3,
       gradient: "neon",
-      features: ["3D gallery effects", "Artwork showcase", "Interactive design", "Mobile optimized"],
+      features: [
+        "Sentiment Analysis",
+        "Word Clouds",
+        "Chart Visualization",
+        "CSV Handling"
+      ],
+    },
+    {
+      title: "Personal Portfolio",
+      description: "Responsive personal portfolio showcasing projects and artwork.",
+      tech: ["React", "Tailwind CSS", "Framer Motion"],
+      icon: ExternalLink,
+      gradient: "neon-reverse",
+      features: [
+        "Responsive Design",
+        "Project Showcase",
+        "Interactive UI",
+        "Modern Aesthetics"
+      ],
     },
   ];
 
@@ -66,9 +94,8 @@ const Projects = () => {
               key={project.title}
               variants={itemVariants}
               whileHover={{ scale: 1.02 }}
-              className={`grid lg:grid-cols-2 gap-8 items-center ${
-                index % 2 === 1 ? "lg:grid-flow-col-dense" : ""
-              }`}
+              className={`grid lg:grid-cols-2 gap-8 items-center ${index % 2 === 1 ? "lg:grid-flow-col-dense" : ""
+                }`}
             >
               {/* Project Info */}
               <div className={`space-y-6 ${index % 2 === 1 ? "lg:col-start-2" : ""}`}>
